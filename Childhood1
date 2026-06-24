@@ -1,0 +1,94 @@
+
+<!-- The Boy Who Stole a Reynolds Pen and a White Notebook — a one-page memoir -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Boy Who Stole a Reynolds Pen and a White Notebook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#FCFCFA;          /* a clean, unlined notebook page */
+    --ink:#211F1C;
+    --soft:#6E6A63;
+    --pen:#1D3A5F;            /* Reynolds blue */
+    --rule:#E8E6DF;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:#EEEDE8;color:var(--ink);
+    font-family:"Newsreader",Georgia,serif;font-size:1.16rem;line-height:1.78;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    max-width:42rem;margin:clamp(1.5rem,4vw,3rem) auto;background:var(--paper);
+    padding:clamp(2.6rem,6vw,4.5rem) clamp(1.6rem,5vw,4rem);
+    box-shadow:0 1px 2px rgba(0,0,0,.05),0 18px 50px -20px rgba(0,0,0,.25);
+    border-radius:2px;
+  }
+  .eyebrow{
+    font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:500;
+    letter-spacing:.26em;text-transform:uppercase;color:var(--pen);margin:0 0 1rem
+  }
+  h1{
+    font-family:"Fraunces",serif;font-weight:600;font-optical-sizing:auto;
+    font-size:clamp(1.9rem,4.6vw,2.7rem);line-height:1.1;letter-spacing:-.015em;
+    margin:0 0 .5rem
+  }
+  /* a single pen-stroke underline */
+  .stroke{display:block;width:8.5rem;height:9px;margin:.2rem 0 1.8rem;color:var(--pen)}
+  .byline{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.08em;
+    color:var(--soft);text-transform:uppercase;margin:0 0 2.2rem}
+  p{margin:0 0 1.35rem}
+  .lead::first-letter{
+    font-family:"Fraunces",serif;font-weight:600;float:left;font-size:3.4rem;
+    line-height:.8;padding:.3rem .12em 0 0;color:var(--pen)
+  }
+  em{font-style:italic}
+  .said{font-family:"Fraunces",serif;font-weight:500;font-size:1.35rem;
+    color:var(--ink);margin:1.6rem 0;line-height:1.4}
+  .close{color:var(--soft);font-style:italic}
+  hr{border:0;border-top:1px solid var(--rule);margin:2.4rem 0 0}
+  @media print{
+    body{background:#fff}
+    .page{box-shadow:none;margin:0;max-width:100%}
+  }
+  ::selection{background:#CFE0EC}
+</style>
+
+<article class="page">
+
+  <p class="eyebrow">A memoir &middot; one page</p>
+  <h1>The Boy Who Stole a Reynolds Pen<br>and a White Notebook</h1>
+  <svg class="stroke" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M2 8 C 40 2, 80 11, 120 5 C 150 1, 175 9, 198 4" fill="none"
+          stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+  </svg>
+  <p class="byline">A childhood, in blue ink</p>
+
+  <p class="lead">I was about ten years old when I learned that some things are far easier to take than to keep.</p>
+
+  <p>In those days, school gave us Sundays, and summer gave us forty-five long days of holiday. For most children that meant rest. For me it meant the fields. I went out as a labourer &mdash; harvesting paddy and cotton, doing whatever work the season asked of me. My hands knew the weight of a sickle long before they knew the ease of a good pen.</p>
+
+  <p>We wrote on slates, mostly, and on ruled notebooks &mdash; small A5 things, every line telling you exactly where your words were allowed to go.</p>
+
+  <p>Then one day the landlord came to the field carrying two things I could not stop looking at: a Reynolds pen, and a notebook that was completely white inside. No lines. No rules. Just clean, open pages waiting for whatever a person might dare to put on them. I had never owned anything like it. To me it looked less like stationery and more like a door.</p>
+
+  <p>That summer the notebook and the pen travelled to the field with him many times, and many times my eyes followed them. Until one day he forgot them.</p>
+
+  <p>I told myself I was only borrowing the chance. I took them.</p>
+
+  <p>Stealing, I discovered, was the simple part &mdash; over in a single moment. The hard part came after: hiding them where my mother would never find them. A blank notebook and a bright pen are loud objects in a small house. I tucked them away in the one place I trusted, far from a mother&rsquo;s all-seeing eyes, and even then I lay awake certain she already knew.</p>
+
+  <p>A few days later, the landlord turned to me. I was the only one among us who went to school, so of course he turned to me. <em>&ldquo;Did you find the notebook?&rdquo;</em> he asked.</p>
+
+  <p class="said">&ldquo;No,&rdquo; I said.</p>
+
+  <p>One word. It cost me more than a full day in the fields ever had.</p>
+
+  <p class="close">I don&rsquo;t write this to make a hero of that boy, or a villain. I write it because I can still see exactly how that white notebook looked &mdash; all those empty pages, no lines to obey &mdash; and how fiercely a working child can long for a thing that simply says: <em>here is some space that belongs to you.</em> I have owned many notebooks since. None of them ever looked as beautiful as the one I should not have taken.</p>
+
+  <hr>
+
+</article>
